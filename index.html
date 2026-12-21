@@ -1,0 +1,62 @@
+<!doctype html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>my website</title>
+
+  <style>
+    body {
+      background-color: #f3e8ff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #7137a8;
+    }
+
+    .box {
+      background-color: white;
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 400px;
+      margin: auto;
+      box-shadow: 0 4px 12px rgba(red, green, blue, 0.1);
+    }
+
+    button {
+      background-color: #9b72cf;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #7137a8;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>Hello, world!</h1>
+
+    <p>Websiteeeeee.</p>
+
+    <p id="message">click the button</p>
+
+    <button onclick="changeMessage()">Click meeee</button>
+  </div>
+
+  <script>
+    function.changeMessage() {
+        document.getElementById("message").innerHTML =
+        "This is a website"
+    }
+  </script>
+</body>
+<html lang="en"></html>
